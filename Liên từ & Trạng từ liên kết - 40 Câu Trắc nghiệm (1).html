@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên từ, Trạng từ liên kết &amp; 40 Câu Trắc nghiệm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-pink: #F6C6CE;
+      --grid-pink: rgba(74, 37, 48, 0.08);
+      --plum: #4A2530;
+      --shadow-plum: #5A2E3A;
+      --coral-bar: #F4A28C;
+      --cream: #FBF1EE;
+      --accent: #F27A6E;
+      --mint-bg: #DDF4E8;
+      --mint-bd: #2F855A;
+      --rose-bg: #FDE2E4;
+      --rose-bd: #C53030;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-pink);
+      background-image:
+        linear-gradient(to right, var(--grid-pink) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-pink) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--plum);
+      min-height: 100vh;
+    }
+
+    .retro-window {
+      background: var(--cream);
+      border: 3px solid var(--plum);
+      border-radius: 16px;
+      box-shadow: 8px 8px 0 var(--shadow-plum);
+    }
+
+    .retro-card {
+      background: #FFFFFF;
+      border: 2.5px solid var(--plum);
+      border-radius: 14px;
+      box-shadow: 4px 4px 0 var(--shadow-plum);
+    }
+
+    .retro-btn {
+      border: 2px solid var(--plum);
+      box-shadow: 3px 3px 0 var(--shadow-plum);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+    }
+
+    .retro-btn:hover:not(:disabled) {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--shadow-plum);
+    }
+
+    .retro-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--shadow-plum);
+    }
+
+    .side-icon {
+      background: var(--cream);
+      border: 2.5px solid var(--plum);
+      border-radius: 14px;
+      box-shadow: 4px 4px 0 var(--shadow-plum);
+    }
+
+    .explain-pop {
+      animation: popIn 0.22s ease-out;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1.5px solid var(--plum);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: #FAD4CC;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="py-4 px-2 sm:py-6 sm:px-4">
+  <div class="max-w-7xl mx-auto flex items-start justify-center gap-4">
+
+    <!-- Left Decorative Desktop Icons (hidden on small screens) -->
+    <aside class="hidden xl:flex flex-col gap-5 w-28 shrink-0 sticky top-6 select-none" aria-hidden="true">
+      <div class="side-icon p-3 flex flex-col items-center text-center">
+        <svg class="w-10 h-10 mb-1.5" viewBox="0 0 48 48" fill="none">
+          <rect x="7" y="8" width="34" height="32" rx="5" fill="#F4A28C" stroke="#4A2530" stroke-width="3"/>
+          <path d="M14 17H34M14 24H30M14 31H25" stroke="#4A2530" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="text-[11px] font-bold leading-tight">FANBOYS &amp; NOTES</span>
+      </div>
+      <div class="side-icon p-3 flex flex-col items-center text-center">
+        <svg class="w-10 h-10 mb-1.5" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="15" fill="#F27A6E" stroke="#4A2530" stroke-width="3"/>
+          <path d="M24 14V24L31 28" stroke="#FBF1EE" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="text-[11px] font-bold leading-tight">GRAMMAR LAB</span>
+      </div>
+      <div class="side-icon p-3 flex flex-col items-center text-center">
+        <svg class="w-10 h-10 mb-1.5" viewBox="0 0 48 48" fill="none">
+          <path d="M12 18L24 11L36 18V35C36 36.7 34.7 38 33 38H15C13.3 38 12 36.7 12 35V18Z" fill="#FBF1EE" stroke="#4A2530" stroke-width="3"/>
+          <path d="M19 26L23 30L30 22" stroke="#4A2530" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="text-[11px] font-bold leading-tight">40 QUIZ SET</span>
+      </div>
+    </aside>
+
+    <!-- Main Browser Window -->
+    <div class="retro-window flex-1 min-w-0 overflow-hidden">
+      <!-- Top Window Title Bar -->
+      <div class="bg-[#F7C5B8] border-b-3 border-[#4A2530] px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-md bg-[#F27A6E] border-2 border-[#4A2530] text-xs font-bold text-[#FBF1EE]">♥</span>
+          <span class="text-xs sm:text-sm font-extrabold tracking-wide truncate">GRAMMAR.EDU — LIÊN TỪ &amp; TRẠNG TỪ LIÊN KẾT</span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0 select-none" aria-hidden="true">
+          <span class="w-6 h-6 rounded border-2 border-[#4A2530] bg-[#FBF1EE] flex items-center justify-center text-xs font-bold">−</span>
+          <span class="w-6 h-6 rounded border-2 border-[#4A2530] bg-[#FBF1EE] flex items-center justify-center text-xs font-bold">□</span>
+          <span class="w-6 h-6 rounded border-2 border-[#4A2530] bg-[#F27A6E] text-[#FBF1EE] flex items-center justify-center text-xs font-bold">×</span>
+        </div>
+      </div>
+
+      <!-- Address / Navigation Bar -->
+      <div class="bg-[var(--coral-bar)] border-b-3 border-[#4A2530] px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex-1 min-w-[210px] bg-[#FBF1EE] border-2 border-[#4A2530] rounded-full px-4 py-1 text-xs sm:text-sm font-semibold truncate">
+          https://www.grammar-review.vn/conjunctions-40-mcq
+        </div>
+        <div class="flex items-center gap-2">
+          <button
+            id="sound-toggle"
+            type="button"
+            onclick="toggleSound()"
+            class="retro-btn bg-[#FBF1EE] px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold cursor-pointer"
+          >
+            🔊 Âm thanh: BẬT
+          </button>
+          <button
+            type="button"
+            onclick="resetQuiz()"
+            class="retro-btn bg-[#F27A6E] text-[#FBF1EE] px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold cursor-pointer"
+          >
+            ↻ Làm lại
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Canvas -->
+      <main class="p-3 sm:p-6 space-y-5">
+        <!-- Header Card -->
+        <section class="retro-card p-4 sm:p-5">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+              <span class="inline-block bg-[#FAD4CC] border-2 border-[#4A2530] rounded-full px-3 py-0.5 text-xs font-bold mb-2">
+                TÀI LIỆU ÔN TẬP NGỮ PHÁP TIẾNG ANH • 7 TRANG PDF
+              </span>
+              <h1 class="text-xl sm:text-2xl font-extrabold leading-snug">
+                Hướng dẫn Liên từ, Trạng từ liên kết &amp; 40 Câu Bài tập Trắc nghiệm
+              </h1>
+              <p class="text-xs sm:text-sm opacity-85 mt-1">
+                Làm đến đâu chấm điểm, phát âm thanh và hiện giải thích chi tiết (ngữ pháp, bẫy dấu câu, dịch nghĩa) ngay lập tức.
+              </p>
+            </div>
+            <div class="grid grid-cols-3 gap-2 shrink-0 text-center">
+              <div class="bg-[#FBF1EE] border-2 border-[#4A2530] rounded-xl px-3 py-2">
+                <div id="stat-score" class="text-lg font-extrabold text-[#C53030]">0/40</div>
+                <div class="text-[11px] font-semibold">Đúng</div>
+              </div>
+              <div class="bg-[#FBF1EE] border-2 border-[#4A2530] rounded-xl px-3 py-2">
+                <div id="stat-done" class="text-lg font-extrabold">0/40</div>
+                <div class="text-[11px] font-semibold">Đã làm</div>
+              </div>
+              <div class="bg-[#FBF1EE] border-2 border-[#4A2530] rounded-xl px-3 py-2">
+                <div id="stat-grade" class="text-lg font-extrabold text-[#2F855A]">0.0</div>
+                <div class="text-[11px] font-semibold">Thang 10</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="mt-4">
+            <div class="w-full h-4 bg-[#FBF1EE] border-2 border-[#4A2530] rounded-full overflow-hidden">
+              <div id="progress-bar" class="h-full bg-[#F27A6E] transition-all duration-300" style="width: 0%;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Primary Tabs -->
+        <nav class="flex flex-wrap gap-2" aria-label="Chuyển mục ôn tập">
+          <button id="tab-quiz" type="button" onclick="switchTab('quiz')" class="retro-btn bg-[#F27A6E] text-[#FBF1EE] px-4 py-2 rounded-xl text-sm font-bold cursor-pointer">
+            1. 40 Câu Trắc nghiệm
+          </button>
+          <button id="tab-theory" type="button" onclick="switchTab('theory')" class="retro-btn bg-[#FBF1EE] px-4 py-2 rounded-xl text-sm font-bold cursor-pointer">
+            2. Tóm tắt Lý thuyết &amp; Bẫy thi
+          </button>
+          <button id="tab-key" type="button" onclick="switchTab('key')" class="retro-btn bg-[#FBF1EE] px-4 py-2 rounded-xl text-sm font-bold cursor-pointer">
+            3. Bảng tra cứu nhanh 40 đáp án
+          </button>
+        </nav>
+
+        <!-- TAB 1: QUIZ -->
+        <section id="view-quiz" class="space-y-4">
+          <div class="retro-card p-3 sm:p-4 flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs sm:text-sm font-bold">Lọc câu hỏi theo nhóm:</span>
+            <div class="flex flex-wrap gap-1.5" id="filter-buttons">
+              <button type="button" data-filter="all" onclick="setFilter('all')" class="filter-btn retro-btn bg-[#FAD4CC] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Tất cả (1–40)</button>
+              <button type="button" data-filter="1-10" onclick="setFilter('1-10')" class="filter-btn retro-btn bg-[#FBF1EE] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Câu 1–10</button>
+              <button type="button" data-filter="11-20" onclick="setFilter('11-20')" class="filter-btn retro-btn bg-[#FBF1EE] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Câu 11–20</button>
+              <button type="button" data-filter="21-30" onclick="setFilter('21-30')" class="filter-btn retro-btn bg-[#FBF1EE] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Câu 21–30</button>
+              <button type="button" data-filter="31-40" onclick="setFilter('31-40')" class="filter-btn retro-btn bg-[#FBF1EE] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Câu 31–40</button>
+              <button type="button" data-filter="wrong" onclick="setFilter('wrong')" class="filter-btn retro-btn bg-[#FBF1EE] px-3 py-1 rounded-lg text-xs font-bold cursor-pointer">Câu làm sai</button>
+            </div>
+          </div>
+
+          <div id="quiz-list" class="space-y-4"></div>
+        </section>
+
+        <!-- TAB 2: THEORY -->
+        <section id="view-theory" class="hidden space-y-5">
+          <div class="retro-card p-4 sm:p-5 space-y-3">
+            <h2 class="text-lg font-extrabold">1. Chiến thuật 3 bước làm bài trắc nghiệm từ nối</h2>
+            <ol class="list-decimal list-inside space-y-1.5 text-sm leading-relaxed">
+              <li><strong>Bước 1 – Xác định cấu trúc ngữ pháp ngay sau chỗ trống:</strong> Mệnh đề (S + V), cụm danh từ / V-ing (N / V-ing), hay động từ nguyên mẫu (V-bare)?</li>
+              <li><strong>Bước 2 – Kiểm tra dấu câu xung quanh chỗ trống:</strong> Dấu chấm (.), chấm phẩy (;), hoặc phẩy (,). Trạng từ liên kết (<em>however, therefore, moreover...</em>) thường đi kèm dấu chấm/chấm phẩy trước và dấu phẩy sau.</li>
+              <li><strong>Bước 3 – Xét nghĩa giữa hai vế câu:</strong> Bổ sung, nguyên nhân – kết quả, tương phản/nhượng bộ, mục đích, điều kiện hay nêu ví dụ.</li>
+            </ol>
+          </div>
+
+          <div class="retro-card p-4 sm:p-5 space-y-3 overflow-x-auto">
+            <h2 class="text-lg font-extrabold">2.1. Liên từ kết hợp (FANBOYS)</h2>
+            <table>
+              <thead>
+                <tr><th>Liên từ</th><th>Ý nghĩa</th><th>Cấu trúc &amp; Lưu ý</th><th>Ví dụ</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>For</strong></td><td>Bởi vì</td><td>Nối 2 mệnh đề độc lập; không đứng đầu câu.</td><td>He stayed home, for he was sick.</td></tr>
+                <tr><td><strong>And</strong></td><td>Và</td><td>Bổ sung thông tin cùng chiều.</td><td>She likes tea and coffee.</td></tr>
+                <tr><td><strong>Nor</strong></td><td>Cũng không</td><td>Đảo ngữ sau <em>nor</em> khi nối 2 mệnh đề độc lập.</td><td>He doesn't smoke, nor does he drink.</td></tr>
+                <tr><td><strong>But</strong></td><td>Nhưng</td><td>Nối 2 ý tương phản.</td><td>She is young, but she is very wise.</td></tr>
+                <tr><td><strong>Or</strong></td><td>Hoặc / Nếu không thì</td><td>Chỉ sự lựa chọn hoặc cảnh báo.</td><td>Hurry up, or you will miss the bus.</td></tr>
+                <tr><td><strong>Yet</strong></td><td>Nhưng / Tuy vậy</td><td>Tương phản bất ngờ (nhấn mạnh hơn <em>but</em>).</td><td>It was raining, yet they went out.</td></tr>
+                <tr><td><strong>So</strong></td><td>Vì vậy / Cho nên</td><td>Chỉ kết quả (vế trước là nguyên nhân).</td><td>It was late, so we went to bed.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="retro-card p-4 sm:p-5 space-y-3 overflow-x-auto">
+            <h2 class="text-lg font-extrabold">2.2. Liên từ tương quan (Correlative Conjunctions)</h2>
+            <table>
+              <thead>
+                <tr><th>Cặp liên từ</th><th>Ý nghĩa</th><th>Quy tắc chia động từ (S–V agreement)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>both A and B</strong></td><td>Cả A và B</td><td>Động từ luôn chia ở số nhiều.</td></tr>
+                <tr><td><strong>either A or B</strong></td><td>Hoặc A hoặc B</td><td>Động từ chia theo chủ ngữ gần nó nhất (B).</td></tr>
+                <tr><td><strong>neither A nor B</strong></td><td>Không A cũng không B</td><td>Động từ chia theo B. Không dùng thêm <em>not</em>.</td></tr>
+                <tr><td><strong>not only A but also B</strong></td><td>Không những A mà còn B</td><td>Chia theo B. Nếu <em>Not only</em> đứng đầu câu phải đảo ngữ.</td></tr>
+                <tr><td><strong>whether A or B</strong></td><td>Liệu A hay B</td><td>Dùng trong câu tường thuật/lựa chọn; không thay bằng <em>if</em> sau giới từ hoặc sát <em>or not</em>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="retro-card p-4 sm:p-5 space-y-3 overflow-x-auto">
+            <h2 class="text-lg font-extrabold">2.3. Liên từ phụ thuộc &amp; Giới từ tương đương</h2>
+            <table>
+              <thead>
+                <tr><th>Nhóm nghĩa</th><th>+ Mệnh đề (S + V)</th><th>+ Cụm danh từ / V-ing</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Nguyên nhân</strong></td><td>because, since, as, now that, seeing that</td><td>because of, due to, owing to, thanks to, on account of</td></tr>
+                <tr><td><strong>Nhượng bộ</strong></td><td>although, though, even though, whereas / while</td><td>despite, in spite of (KHÔNG có "despite of")</td></tr>
+                <tr><td><strong>Thời gian</strong></td><td>when, while, as soon as, before, after, until, till, since, whenever, once</td><td>during (+ N), before/after (+ V-ing/N), until (+ mốc thời gian)</td></tr>
+                <tr><td><strong>Điều kiện</strong></td><td>if, unless (= if not), provided (that), as long as, in case (+ S + V)</td><td>in case of (+ N)</td></tr>
+                <tr><td><strong>Thay thế</strong></td><td>rather than (tùy cấu trúc song song)</td><td>instead of (+ N / V-ing)</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="retro-card p-4 sm:p-5 space-y-3 overflow-x-auto">
+            <h2 class="text-lg font-extrabold">2.4. Trạng từ liên kết (Conjunctive Adverbs)</h2>
+            <p class="text-sm">Cấu trúc chuẩn: <code>S + V; however, S + V.</code> hoặc <code>S + V. However, S + V.</code></p>
+            <table>
+              <thead>
+                <tr><th>Mối quan hệ</th><th>Từ phổ biến</th><th>Nghĩa tiếng Việt</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Tương phản</strong></td><td>however, nevertheless, nonetheless, on the other hand, in contrast, still</td><td>Tuy nhiên, dẫu vậy, mặt khác, trái lại</td></tr>
+                <tr><td><strong>Nguyên nhân - Kết quả</strong></td><td>therefore, thus, hence, consequently, as a result, accordingly</td><td>Vì vậy, do đó, kết quả là, theo đó</td></tr>
+                <tr><td><strong>Bổ sung ý</strong></td><td>moreover, furthermore, in addition, besides, additionally</td><td>Hơn nữa, ngoài ra, bên cạnh đó</td></tr>
+                <tr><td><strong>Điều kiện ngược</strong></td><td>otherwise</td><td>Nếu không thì (= or else)</td></tr>
+                <tr><td><strong>Thời gian / Đồng thời</strong></td><td>meanwhile, in the meantime, subsequently, then</td><td>Trong khi đó, sau đó, tiếp theo</td></tr>
+                <tr><td><strong>Nhấn mạnh / Làm rõ</strong></td><td>in fact, indeed, in other words, namely, specifically</td><td>Thực tế là, nói cách khác, cụ thể là</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="retro-card p-4 sm:p-5 space-y-2.5 text-sm">
+              <h2 class="text-lg font-extrabold">2.5. Chỉ mục đích &amp; 2.7. Nêu ví dụ</h2>
+              <p><strong>in order (not) to / so as (not) to + V:</strong> cùng chủ ngữ.</p>
+              <p><strong>so that / in order that + S + V (can/could/will/would):</strong> chỉ mục đích.</p>
+              <p><strong>for + N / V-ing:</strong> công dụng / mục đích chung.</p>
+              <p><strong>such as / like + N/V-ing:</strong> liệt kê ví dụ (không dấu phẩy ngay sau <em>such as</em>).</p>
+              <p><strong>for example / for instance:</strong> thường tách bằng dấu phẩy.</p>
+            </div>
+            <div class="retro-card p-4 sm:p-5 space-y-2.5 text-sm">
+              <h2 class="text-lg font-extrabold">2.6. Kết quả &amp; Mức độ + 3. Bẫy thi</h2>
+              <p><strong>so + adj/adv + that</strong> | <strong>so + many/few + N(số nhiều)</strong> | <strong>so + much/little + N(không đếm được)</strong>.</p>
+              <p><strong>such + (a/an) + adj + N + that</strong> (không dùng <em>a/an</em> với danh từ không đếm được như <em>weather</em>).</p>
+              <p><strong>too + adj/adv + (for O) + to V</strong> | <strong>adj/adv + enough + to V</strong> / <strong>enough + N + to V</strong>.</p>
+              <p><strong>Bẫy:</strong> Không dùng <em>Although... but...</em> hay <em>Because... so...</em>; không có <em>despite of</em>; phân biệt <em>besides</em> (ngoài ra) &amp; <em>beside</em> (bên cạnh); đảo tính từ <em>Adj/Adv + as/though + S + V</em>.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: ANSWER KEY TABLE -->
+        <section id="view-key" class="hidden retro-card p-4 sm:p-5 overflow-x-auto">
+          <h2 class="text-lg font-extrabold mb-3">3. Bảng tra cứu nhanh 40 đáp án</h2>
+          <table id="key-table">
+            <thead>
+              <tr>
+                <th>Câu</th>
+                <th>Đ/A</th>
+                <th>Giải thích nhanh</th>
+                <th>Câu</th>
+                <th>Đ/A</th>
+                <th>Giải thích nhanh</th>
+              </tr>
+            </thead>
+            <tbody id="key-tbody"></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <!-- Right Decorative Desktop Icons (hidden on small screens) -->
+    <aside class="hidden xl:flex flex-col gap-5 w-28 shrink-0 sticky top-6 select-none" aria-hidden="true">
+      <div class="side-icon p-3 flex flex-col items-center text-center">
+        <svg class="w-10 h-10 mb-1.5" viewBox="0 0 48 48" fill="none">
+          <rect x="8" y="13" width="32" height="24" rx="4" fill="#F4A28C" stroke="#4A2530" stroke-width="3"/>
+          <path d="M8 19H40" stroke="#4A2530" stroke-width="3"/>
+          <circle cx="15" cy="30" r="3" fill="#FBF1EE"/>
+        </svg>
+        <span class="text-[11px] font-bold leading-tight">REMINDERS</span>
+      </div>
+      <div class="side-icon p-3 flex flex-col items-center text-center">
+        <svg class="w-10 h-10 mb-1.5" viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="15" fill="#F27A6E" stroke="#4A2530" stroke-width="3"/>
+          <path d="M15 21C21 18 27 18 33 21M17 27C22 25 26 25 31 27" stroke="#FBF1EE" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="text-[11px] font-bold leading-tight">AUDIO SFX</span>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const QUESTIONS = [
+      { id: 1, q: "_____ the heavy rain, the football match continued as scheduled.", opts: ["Although", "Despite", "Because", "However"], ans: "B", short: "+ cụm N (the heavy rain), nghĩa tương phản", rule: "Giới từ nhượng bộ (Despite + N/V-ing)", trans: "Bất chấp cơn mưa lớn, trận đấu bóng đá vẫn diễn ra theo lịch." },
+      { id: 2, q: "She studied very hard _____ pass the final entrance examination.", opts: ["in order that", "so that", "in order to", "such as"], ans: "C", short: "+ V-bare (pass), chỉ mục đích", rule: "in order to + V nguyên mẫu (cùng chủ ngữ)", trans: "Cô ấy học rất chăm chỉ để đỗ kỳ thi tuyển sinh cuối cùng." },
+      { id: 3, q: "We bought a lot of snacks _____ we wouldn't get hungry during the trip.", opts: ["so as to", "in order to", "so that", "because of"], ans: "C", short: "+ mệnh đề (we wouldn't...), mục đích", rule: "so that + S + V (would/could/will)", trans: "Chúng tôi mua nhiều đồ ăn vặt để không bị đói trong chuyến đi." },
+      { id: 4, q: "I love tropical fruits, _____ mangoes, pineapples, and papayas.", opts: ["such as", "such", "so as", "for example that"], ans: "A", short: "Liệt kê danh từ ví dụ (such as + N)", rule: "such as + cụm danh từ liệt kê", trans: "Tôi thích trái cây nhiệt đới, chẳng hạn như xoài, dứa và đu đủ." },
+      { id: 5, q: "He was tired; _____, he stayed up late to finish his report.", opts: ["although", "however", "but", "despite"], ans: "B", short: "Sau dấu ';', trước dấu ',' (tương phản)", rule: "Trạng từ liên kết however (;, ...)", trans: "Anh ấy mệt; tuy nhiên, anh ấy vẫn thức khuya để hoàn thành báo cáo." },
+      { id: 6, q: "The weather was _____ cold that we decided to stay indoors all day.", opts: ["such", "too", "so", "enough"], ans: "C", short: "so + adj + that", rule: "Cấu trúc kết quả: S + be + so + adj + that + S + V", trans: "Thời tiết lạnh đến mức chúng tôi quyết định ở trong nhà cả ngày." },
+      { id: 7, q: "It was _____ an interesting movie that we watched it twice.", opts: ["so", "such", "very", "too"], ans: "B", short: "such + a/an + adj + N + that", rule: "Cấu trúc kết quả: such + a/an + adj + N(đếm được số ít) + that", trans: "Đó là một bộ phim thú vị đến mức chúng tôi xem hai lần." },
+      { id: 8, q: "The flight was delayed _____ the thick fog at the airport.", opts: ["because", "since", "because of", "although"], ans: "C", short: "+ cụm N (the thick fog), nguyên nhân", rule: "because of + cụm danh từ chỉ nguyên nhân", trans: "Chuyến bay bị hoãn vì sương mù dày đặc ở sân bay." },
+      { id: 9, q: "_____ she is only ten years old, she plays the piano brilliantly.", opts: ["In spite of", "Despite", "Because", "Although"], ans: "D", short: "+ mệnh đề (she is...), nhượng bộ", rule: "Liên từ phụ thuộc Although + S + V", trans: "Mặc dù mới mười tuổi, cô ấy chơi đàn piano rất xuất sắc." },
+      { id: 10, q: "He didn't prepare for the test; _____, he got a very low score.", opts: ["therefore", "moreover", "however", "otherwise"], ans: "A", short: "Trạng từ chỉ kết quả (vì vậy)", rule: "therefore (do đó, vì vậy) nối quan hệ nhân - quả", trans: "Anh ấy không chuẩn bị cho bài kiểm tra; vì vậy, điểm rất thấp." },
+      { id: 11, q: "Take an umbrella with you _____ it rains this afternoon.", opts: ["in case of", "in case", "unless", "because"], ans: "B", short: "in case + S + V (phòng khi)", rule: "in case + mệnh đề chỉ sự phòng ngừa", trans: "Hãy mang theo ô phòng khi chiều nay trời mưa." },
+      { id: 12, q: "You should hurry up; _____, you will miss the last train home.", opts: ["therefore", "however", "otherwise", "moreover"], ans: "C", short: "otherwise (nếu không thì)", rule: "Trạng từ liên kết otherwise = or else", trans: "Bạn nên nhanh lên; nếu không thì bạn sẽ lỡ chuyến tàu cuối về nhà." },
+      { id: 13, q: "She walked quietly _____ wake the sleeping baby.", opts: ["so as not to", "in order to not", "so that not", "for not"], ans: "A", short: "Phủ định: so as not to + V", rule: "Đặt not ngay trước to trong so as not to + V", trans: "Cô ấy bước nhẹ nhàng để không đánh thức em bé đang ngủ." },
+      { id: 14, q: "Neither Tom _____ his brothers are going to the party tonight.", opts: ["or", "nor", "and", "but"], ans: "B", short: "Cặp liên từ neither A nor B", rule: "Liên từ tương quan: neither ... nor ...", trans: "Cả Tom lẫn các anh trai của cậu ấy đều không đi dự tiệc tối nay." },
+      { id: 15, q: "Not only is she intelligent, _____ she is also very kind to everyone.", opts: ["and", "or", "but", "so"], ans: "C", short: "Cặp not only... but also...", rule: "Liên từ tương quan: not only ... but (also) ...", trans: "Cô ấy không chỉ thông minh mà còn rất tốt bụng với mọi người." },
+      { id: 16, q: "_____ working hard, he couldn't afford to buy a new car.", opts: ["Although", "Even though", "In spite of", "Despite of"], ans: "C", short: "in spite of + V-ing (không có despite of)", rule: "in spite of + V-ing chỉ sự nhượng bộ", trans: "Dù làm việc chăm chỉ, anh ấy vẫn không đủ tiền mua ô tô mới." },
+      { id: 17, q: "The city is famous for its museums; _____, it has wonderful street food.", opts: ["however", "therefore", "moreover", "otherwise"], ans: "C", short: "Bổ sung ý (hơn nữa)", rule: "moreover dùng để bổ sung thông tin cùng chiều", trans: "Thành phố nổi tiếng với bảo tàng; hơn nữa, ẩm thực đường phố rất tuyệt." },
+      { id: 18, q: "They had _____ many suitcases that they couldn't fit them in the taxi.", opts: ["so", "such", "too", "very"], ans: "A", short: "so + many + N + that", rule: "so + many/few + danh từ đếm được số nhiều + that", trans: "Họ có nhiều vali đến mức không thể nhét vừa vào xe taxi." },
+      { id: 19, q: "_____ you finish your homework, you cannot go out with your friends.", opts: ["If", "Unless", "As long as", "Provided"], ans: "B", short: "unless = nếu không", rule: "Unless (= If... not) diễn tả điều kiện phủ định", trans: "Trừ khi bạn làm xong bài tập, bạn không thể ra ngoài với bạn bè." },
+      { id: 20, q: "I turned off the TV _____ I could concentrate on reading my book.", opts: ["so as to", "in order to", "in order that", "because of"], ans: "C", short: "in order that + S + V", rule: "in order that + mệnh đề chỉ mục đích", trans: "Tôi tắt TV để có thể tập trung đọc sách." },
+      { id: 21, q: "_____ he was a beginner, he solved the puzzle in just five minutes.", opts: ["Even though", "Despite", "Due to", "Because of"], ans: "A", short: "+ mệnh đề, nghĩa nhượng bộ", rule: "Even though + S + V", trans: "Dù là người mới bắt đầu, anh ấy đã giải câu đố chỉ trong 5 phút." },
+      { id: 22, q: "He is _____ short to reach the top shelf without a chair.", opts: ["so", "such", "enough", "too"], ans: "D", short: "too + adj + to V (quá... không thể)", rule: "too + adj + to V mang nghĩa phủ định", trans: "Anh ấy quá thấp để với tới kệ trên cùng nếu không có ghế." },
+      { id: 23, q: "We went to the beach _____ staying at home this weekend.", opts: ["instead", "instead of", "rather than", "because of"], ans: "B", short: "instead of + V-ing (thay vì)", rule: "instead of + N / V-ing", trans: "Cuối tuần này chúng tôi đi biển thay vì ở nhà." },
+      { id: 24, q: "She prefers coffee, _____ her husband always drinks green tea.", opts: ["whereas", "despite", "because", "so that"], ans: "A", short: "Tương phản trực tiếp giữa 2 vế", rule: "whereas (trong khi đó) nối 2 mệnh đề đối lập", trans: "Cô ấy thích cà phê, trong khi chồng cô luôn uống trà xanh." },
+      { id: 25, q: "Both my sister _____ my brother enjoy playing badminton after school.", opts: ["or", "nor", "and", "but"], ans: "C", short: "Cặp liên từ both A and B", rule: "both ... and ... (động từ số nhiều)", trans: "Cả chị/em gái và anh/em trai tôi đều thích chơi cầu lông sau giờ học." },
+      { id: 26, q: "Many people exercise daily to stay healthy. _____, they swim or jog.", opts: ["Such as", "For example", "In order to", "Despite"], ans: "B", short: "Đầu câu nêu ví dụ + mệnh đề", rule: "For example, + S + V", trans: "Nhiều người tập thể dục hằng ngày để khỏe mạnh. Ví dụ, họ bơi hoặc chạy bộ." },
+      { id: 27, q: "The project succeeded _____ the team's great effort and cooperation.", opts: ["because", "although", "thanks to", "in spite of"], ans: "C", short: "thanks to + N (nhờ có)", rule: "thanks to + cụm danh từ chỉ nguyên nhân tích cực", trans: "Dự án thành công nhờ nỗ lực và sự hợp tác tuyệt vời của nhóm." },
+      { id: 28, q: "He doesn't like spicy food, _____ does he eat seafood.", opts: ["so", "yet", "nor", "for"], ans: "C", short: "nor + đảo ngữ (cũng không)", rule: "Liên từ kết hợp nor + trợ động từ + S + V", trans: "Anh ấy không thích đồ cay, cũng không ăn hải sản." },
+      { id: 29, q: "It was _____ nice weather that we had a picnic in the park.", opts: ["so", "such", "such a", "very"], ans: "B", short: "không đếm được → không dùng a", rule: "such + adj + danh từ không đếm được (weather) + that", trans: "Thời tiết đẹp đến mức chúng tôi đã đi dã ngoại ở công viên." },
+      { id: 30, q: "_____ he studied hard, he failed the driving test.", opts: ["Despite", "In spite of", "Because", "Though"], ans: "D", short: "though + mệnh đề (mặc dù)", rule: "Though + S + V", trans: "Dù học chăm chỉ, anh ấy vẫn trượt kỳ thi lái xe." },
+      { id: 31, q: "You can borrow my laptop _____ you return it before Monday.", opts: ["as long as", "unless", "in case of", "however"], ans: "A", short: "as long as (miễn là)", rule: "as long as (= provided that) chỉ điều kiện", trans: "Bạn có thể mượn laptop của tôi miễn là trả trước thứ Hai." },
+      { id: 32, q: "She didn't have _____ money to buy that expensive handbag.", opts: ["too", "so", "such", "enough"], ans: "D", short: "enough + N (đủ tiền)", rule: "enough + danh từ + to V", trans: "Cô ấy không có đủ tiền để mua chiếc túi xách đắt tiền đó." },
+      { id: 33, q: "I was cooking dinner. _____, my brother was setting the table.", opts: ["However", "Meanwhile", "Therefore", "Otherwise"], ans: "B", short: "meanwhile (trong khi đó)", rule: "Trạng từ liên kết chỉ hành động diễn ra song song", trans: "Tôi đang nấu bữa tối. Trong khi đó, anh/em trai tôi đang dọn bàn." },
+      { id: 34, q: "This machine is used _____ measuring blood pressure accurately.", opts: ["for", "to", "in order to", "so as to"], ans: "A", short: "be used for + V-ing (công dụng)", rule: "be used for + V-ing / N chỉ công dụng", trans: "Máy này dùng để đo huyết áp một cách chính xác." },
+      { id: 35, q: "The road was icy; _____, several accidents occurred during the morning.", opts: ["nevertheless", "moreover", "consequently", "whereas"], ans: "C", short: "consequently (hậu quả là)", rule: "Trạng từ liên kết chỉ hệ quả", trans: "Đường đóng băng; hậu quả là nhiều vụ tai nạn xảy ra vào buổi sáng." },
+      { id: 36, q: "_____ working at a bank, she volunteers at a local animal shelter.", opts: ["Beside", "Besides", "Despite", "Because"], ans: "B", short: "besides + V-ing (ngoài ra)", rule: "Phân biệt besides (ngoài ra) và beside (bên cạnh)", trans: "Ngoài việc làm ở ngân hàng, cô ấy còn làm tình nguyện ở trạm cứu hộ thú." },
+      { id: 37, q: "He spoke _____ quickly that nobody could understand what he said.", opts: ["such", "so", "too", "enough"], ans: "B", short: "so + adv + that", rule: "so + trạng từ (quickly) + that", trans: "Anh ấy nói nhanh đến mức không ai hiểu anh ấy nói gì." },
+      { id: 38, q: "Call me _____ an emergency while I am away.", opts: ["in case", "in case of", "unless", "so that"], ans: "B", short: "in case of + N (trong trường hợp)", rule: "in case of + cụm danh từ", trans: "Hãy gọi cho tôi trong trường hợp khẩn cấp khi tôi vắng mặt." },
+      { id: 39, q: "Tired _____ he was, he helped me carry all the boxes upstairs.", opts: ["despite", "because", "as", "however"], ans: "C", short: "Đảo tính từ: Adj + as + S + V", rule: "Cấu trúc nhượng bộ đảo ngữ: Adj/Adv + as/though + S + V", trans: "Dù mệt, anh ấy vẫn giúp tôi mang hết thùng lên lầu." },
+      { id: 40, q: "She decided to take the job _____ the salary was lower than expected.", opts: ["despite", "in spite of", "because of", "although"], ans: "D", short: "although + mệnh đề", rule: "although + S + V chỉ sự nhượng bộ", trans: "Cô ấy quyết định nhận việc mặc dù lương thấp hơn dự kiến." }
+    ];
+
+    const state = {
+      answers: {},
+      filter: "all",
+      tab: "quiz",
+      sound: true
+    };
+
+    let audioCtx = null;
+    function playTone(isCorrect) {
+      if (!state.sound) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const now = audioCtx.currentTime;
+        if (isCorrect) {
+          [523.25, 659.25, 783.99].forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(freq, now + i * 0.07);
+            gain.gain.setValueAtTime(0.14, now + i * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.07 + 0.25);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.07);
+            osc.stop(now + i * 0.07 + 0.26);
+          });
+        } else {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(190, now);
+          osc.frequency.linearRampToValueAtTime(135, now + 0.24);
+          gain.gain.setValueAtTime(0.1, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.28);
+        }
+      } catch (_) {}
+    }
+
+    function toggleSound() {
+      state.sound = !state.sound;
+      const btn = document.getElementById("sound-toggle");
+      btn.textContent = state.sound ? "🔊 Âm thanh: BẬT" : "🔇 Âm thanh: TẮT";
+    }
+
+    function switchTab(tab) {
+      state.tab = tab;
+      ["quiz", "theory", "key"].forEach((t) => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tab) {
+          btn.className = "retro-btn bg-[#F27A6E] text-[#FBF1EE] px-4 py-2 rounded-xl text-sm font-bold cursor-pointer";
+        } else {
+          btn.className = "retro-btn bg-[#FBF1EE] px-4 py-2 rounded-xl text-sm font-bold cursor-pointer";
+        }
+      });
+    }
+
+    function setFilter(filter) {
+      state.filter = filter;
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        const active = btn.dataset.filter === filter;
+        btn.className = `filter-btn retro-btn px-3 py-1 rounded-lg text-xs font-bold cursor-pointer ${
+          active ? "bg-[#FAD4CC]" : "bg-[#FBF1EE]"
+        }`;
+      });
+      renderQuiz();
+    }
+
+    function selectAnswer(id, choice) {
+      if (state.answers[id]) return;
+      const item = QUESTIONS.find((x) => x.id === id);
+      if (!item) return;
+      state.answers[id] = choice;
+      playTone(choice === item.ans);
+      updateStats();
+      renderQuiz();
+    }
+
+    function resetQuiz() {
+      state.answers = {};
+      updateStats();
+      renderQuiz();
+    }
+
+    function updateStats() {
+      const done = Object.keys(state.answers).length;
+      let correct = 0;
+      for (const [id, choice] of Object.entries(state.answers)) {
+        const item = QUESTIONS.find((x) => x.id === Number(id));
+        if (item && item.ans === choice) correct++;
+      }
+      const grade = ((correct / QUESTIONS.length) * 10).toFixed(1);
+      document.getElementById("stat-score").textContent = `${correct}/${QUESTIONS.length}`;
+      document.getElementById("stat-done").textContent = `${done}/${QUESTIONS.length}`;
+      document.getElementById("stat-grade").textContent = grade;
+      document.getElementById("progress-bar").style.width = `${(done / QUESTIONS.length) * 100}%`;
+    }
+
+    function filteredQuestions() {
+      switch (state.filter) {
+        case "1-10": return QUESTIONS.filter((q) => q.id >= 1 && q.id <= 10);
+        case "11-20": return QUESTIONS.filter((q) => q.id >= 11 && q.id <= 20);
+        case "21-30": return QUESTIONS.filter((q) => q.id >= 21 && q.id <= 30);
+        case "31-40": return QUESTIONS.filter((q) => q.id >= 31 && q.id <= 40);
+        case "wrong": return QUESTIONS.filter((q) => state.answers[q.id] && state.answers[q.id] !== q.ans);
+        default: return QUESTIONS;
+      }
+    }
+
+    function renderQuiz() {
+      const list = document.getElementById("quiz-list");
+      const items = filteredQuestions();
+
+      if (!items.length) {
+        list.innerHTML = `<div class="retro-card p-6 text-center text-sm font-bold">Chưa có câu làm sai nào trong bộ lọc này!</div>`;
+        return;
+      }
+
+      const letters = ["A", "B", "C", "D"];
+      list.innerHTML = items.map((item) => {
+        const picked = state.answers[item.id];
+        const answered = Boolean(picked);
+        const isCorrect = picked === item.ans;
+
+        const optsHtml = item.opts.map((opt, idx) => {
+          const letter = letters[idx];
+          let cls = "bg-[#FBF1EE] hover:bg-[#FAD4CC]";
+          let badge = "";
+
+          if (answered) {
+            if (letter === item.ans) {
+              cls = "bg-[#DDF4E8] border-[#2F855A] text-[#1D4D35]";
+              badge = " ✓";
+            } else if (letter === picked) {
+              cls = "bg-[#FDE2E4] border-[#C53030] text-[#7F1D1D]";
+              badge = " ✕";
+            } else {
+              cls = "bg-[#F7EFEA] opacity-65";
+            }
+          }
+
+          return `
+            <button
+              type="button"
+              ${answered ? "disabled" : ""}
+              onclick="selectAnswer(${item.id}, '${letter}')"
+              class="retro-btn ${cls} px-3.5 py-2.5 rounded-xl text-left text-sm font-semibold flex items-center gap-2 ${answered ? "cursor-default" : "cursor-pointer"}"
+            >
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-md bg-white border border-[#4A2530] text-xs font-extrabold shrink-0">${letter}</span>
+              <span class="flex-1">${opt}${badge}</span>
+            </button>
+          `;
+        }).join("");
+
+        const explainHtml = answered ? `
+          <div class="explain-pop mt-3 p-3.5 rounded-xl border-2 ${
+            isCorrect
+              ? "bg-[#DDF4E8] border-[#2F855A] text-[#1D4D35]"
+              : "bg-[#FDE2E4] border-[#C53030] text-[#7F1D1D]"
+          } text-sm space-y-1">
+            <div class="font-extrabold">
+              ${isCorrect ? "✓ Chính xác!" : "✕ Chưa chính xác!"} Đáp án đúng: ${item.ans} (${item.opts[letters.indexOf(item.ans)]})
+            </div>
+            <div><strong>Quy tắc &amp; bẫy:</strong> ${item.rule} — <em>${item.short}</em>.</div>
+            <div><strong>Dịch nghĩa:</strong> ${item.trans}</div>
+          </div>
+        ` : "";
+
+        return `
+          <article class="retro-card p-4 sm:p-5">
+            <div class="flex items-start justify-between gap-2 mb-3">
+              <h3 class="text-sm sm:text-base font-extrabold leading-snug">
+                <span class="inline-block bg-[#F4A28C] border-2 border-[#4A2530] rounded-lg px-2 py-0.5 mr-1.5 text-xs">Câu ${item.id}</span>
+                ${item.q}
+              </h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">${optsHtml}</div>
+            ${explainHtml}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderKeyTable() {
+      const tbody = document.getElementById("key-tbody");
+      const rows = [];
+      for (let i = 0; i < 20; i++) {
+        const left = QUESTIONS[i];
+        const right = QUESTIONS[i + 20];
+        rows.push(`
+          <tr>
+            <td class="font-bold text-center">${left.id}</td>
+            <td class="font-extrabold text-center">${left.ans}</td>
+            <td>${left.short}</td>
+            <td class="font-bold text-center">${right.id}</td>
+            <td class="font-extrabold text-center">${right.ans}</td>
+            <td>${right.short}</td>
+          </tr>
+        `);
+      }
+      tbody.innerHTML = rows.join("");
+    }
+
+    renderKeyTable();
+    renderQuiz();
+    updateStats();
+  </script>
+</body>
+</html>
